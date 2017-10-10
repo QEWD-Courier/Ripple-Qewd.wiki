@@ -1,4 +1,4 @@
 Welcome to the Qewd-Ripple wiki!
 
 
-#How to add a Heading
+Please explore the [Ripple Showcase Stack Documentation](http://docs-showcase.ripple.foundation/) for documentation on Ripple-Qewd, aka Qewd-Ripple
